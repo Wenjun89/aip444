@@ -1,0 +1,48 @@
+{
+  "slug": "database-analyst-toronto-on-indeed-com",
+  "sourceFile": "Database Analyst - Toronto, ON - Indeed.com.pdf",
+  "contentHash": "decb0a0eff6c2bb5a3cbcadae51062493a9745717b57f14e11aa36b28e35d7c2",
+  "extractedAt": "2026-12-02T16:03:19.363Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Database Analyst",
+    "company": "York University",
+    "location": "Toronto, ON",
+    "remoteStatus": null,
+    "requiredSkills": [
+      "Effective verbal and written communication",
+      "Strong organizational skills",
+      "Ability to work independently",
+      "Effective customer service and interpersonal skills",
+      "Ability to safeguard sensitive and confidential data",
+      "Ability to provide technical guidance and leadership",
+      "Ability to interpret, develop, and diagram data models",
+      "Ability to program, configure, manage, and maintain complex relational databases",
+      "Highly proficient in the use of e-mail, word processing, spreadsheet, database, and presentation software",
+      "Familiar with a wide cross-section of computer hardware, operating systems, and software"
+    ],
+    "preferredSkills": [],
+    "experienceLevel": "3 years",
+    "educationRequirements": [
+      "University Degree in related field, preferably in Statistics, Mathematics, Information Systems or Business Administration",
+      "Equivalent of 4 years recent experience working at York University"
+    ],
+    "salaryRange": "84,234 $ par an",
+    "keyResponsibilities": [
+      "Provides primary support for the Centre for Career Design's suite of online platforms and databases",
+      "System customization, troubleshooting complex user access issues, system reporting and diagnosis, configuration",
+      "Extracts and visualizes data across platforms and databases for internal and external reporting purposes",
+      "Assists with the creation and dissemination of student and corporate partner Net Promoter Score (NPS) surveys"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [
+        "Verification of degree(s), credentials(s), or equivalencies from accredited institutions at the time of interview"
+      ],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "Positive, supportive and inclusive environment",
+        "Commitment to enhancing environmentally and socially responsible practices"
+      ]
+    }
+  }
+}

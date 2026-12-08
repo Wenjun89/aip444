@@ -1,0 +1,52 @@
+{
+  "slug": "talent-com-job-search-find-jobs-hiring-near-you",
+  "sourceFile": "Talent.com_ Job Search _ Find Jobs Hiring Near You.pdf",
+  "contentHash": "c6673f56a9670e64fb9afdb2c826d19e42406a246dfe320532eac3da486e47ee",
+  "extractedAt": "2026-12-02T16:03:40.137Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Software Engineer",
+    "company": "Mercor",
+    "location": "Remote",
+    "remoteStatus": "remote",
+    "requiredSkills": [
+      "Strong Python skills",
+      "Experience with APIs",
+      "Experience with backend systems",
+      "Experience with debugging",
+      "Familiarity with Docker",
+      "Familiarity with Linux",
+      "Ability to work with configuration files",
+      "Ability to work with deployment pipelines",
+      "Problem-solving skills",
+      "Attention to technical detail"
+    ],
+    "preferredSkills": [
+      "Experience with FastMCP or similar frameworks",
+      "Experience integrating third-party apps or developer tools",
+      "Familiarity with web apps",
+      "Familiarity with databases",
+      "Familiarity with containerized environments"
+    ],
+    "experienceLevel": null,
+    "educationRequirements": [],
+    "salaryRange": "CA$40.00–CA$50.00 hourly",
+    "keyResponsibilities": [
+      "Build MCP servers in Python using FastMCP",
+      "Integrate web or desktop applications into RL Studio",
+      "Work with APIs, Docker, Linux environments, and service configuration",
+      "Implement populate/snapshot hooks for app state management",
+      "Test apps locally and debug build, runtime, and permission issues",
+      "Ensure apps meet platform validation and deployment requirements"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [
+        "Upload resume",
+        "AI interview based on your resume",
+        "Submit form"
+      ],
+      "technicalAssessments": [],
+      "competenciesAndValues": []
+    }
+  }
+}

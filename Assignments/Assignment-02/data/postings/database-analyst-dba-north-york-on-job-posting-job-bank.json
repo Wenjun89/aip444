@@ -1,0 +1,92 @@
+{
+  "slug": "database-analyst-dba-north-york-on-job-posting-job-bank",
+  "sourceFile": "database analyst (DBA) - North York, ON - Job posting - Job Bank.pdf",
+  "contentHash": "82beb8031809a5a36ec6dbd8fa745a2bb5d7fe2cfb6ec75a9455417b18249413",
+  "extractedAt": "2026-12-02T16:03:27.958Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Database analyst (DBA)",
+    "company": "Connexall",
+    "location": "North York, ON",
+    "remoteStatus": "onsite",
+    "requiredSkills": [
+      "Data Science",
+      "Develop and maintain computer databases",
+      "Document reporting needs, queries, logic, results and recommendations to other information systems professionals",
+      "Liaise with staff on data requirements, collection and availability",
+      "Provide advice to other informatics professionals regarding database management tools",
+      "Test data models and database management systems",
+      "Design and develop database",
+      "Operate database management systems to analyze data",
+      "Develop and implement data administration policy, standards and models",
+      "Research and document data requirements, data collection and administration policy, and data access rules",
+      "Lead and co-ordinate teams of data administrators in the development and implementation of data policies, standards and models",
+      "Write scripts related to stored procedures and triggers"
+    ],
+    "preferredSkills": [
+      "Shell script",
+      "Linux",
+      "Unix",
+      "MS SQL Server",
+      "Networking software",
+      "Networking security",
+      "Desktop applications",
+      "Security software",
+      "MySQL",
+      "Word processing software",
+      "Programming software",
+      "Mapping and data visualization software",
+      "Database software",
+      "Programming languages",
+      "Software development",
+      "Data analysis software",
+      "MS Office",
+      "MS Windows",
+      "Amazon Web Services (AWS)",
+      " .NET",
+      "Git",
+      "Python",
+      "SASS",
+      "SQL",
+      "XML",
+      "Unix Shell Scripting",
+      "Business intelligence",
+      "Electronic mail",
+      "Database development",
+      "MS Active Directory"
+    ],
+    "experienceLevel": "2 years to less than 3 years",
+    "educationRequirements": [
+      "College, CEGEP or other non-university certificate or diploma from a program of 1 year to 2 years"
+    ],
+    "salaryRange": "95,000 annually",
+    "keyResponsibilities": [
+      "Develop and maintain computer databases",
+      "Document reporting needs, queries, logic, results and recommendations to other information systems professionals",
+      "Liaise with staff on data requirements, collection and availability",
+      "Provide advice to other informatics professionals regarding database management tools",
+      "Test data models and database management systems",
+      "Design and develop database",
+      "Operate database management systems to analyze data",
+      "Develop and implement data administration policy, standards and models",
+      "Research and document data requirements, data collection and administration policy, and data access rules",
+      "Lead and co-ordinate teams of data administrators in the development and implementation of data policies, standards and models",
+      "Write scripts related to stored procedures and triggers"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "Accurate",
+        "Efficient interpersonal skills",
+        "Excellent oral communication",
+        "Initiative",
+        "Judgement",
+        "Organized",
+        "Team player",
+        "Adaptability",
+        "Accountability"
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "data-analyst-informatics-and-systems-mississauga-on-job-post",
+  "sourceFile": "data analyst - informatics and systems - Mississauga, ON - Job posting - Job Bank.pdf",
+  "contentHash": "b7b031dc0a1b1938eed217eb5aa4c2d41b1a3f4ad557442beac8fea5e0cc7977",
+  "extractedAt": "2026-12-02T16:03:08.620Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Data analyst - informatics and systems",
+    "company": "Snappay Inc.",
+    "location": "Mississauga, ON",
+    "remoteStatus": "onsite",
+    "requiredSkills": [
+      "Data Science",
+      "Database management tools",
+      "Database design and development",
+      "Database management systems",
+      "Data administration policy",
+      "Data collection and administration policy",
+      "Data access rules",
+      "Network access and usage policies",
+      "Backup and recovery procedures",
+      "Stored procedures and triggers",
+      "User requirements documentation"
+    ],
+    "preferredSkills": [
+      "Computer and technology knowledge",
+      "Data Warehouse",
+      "Programming software",
+      "Database software",
+      "Spreadsheet",
+      "SASS",
+      "SQL"
+    ],
+    "experienceLevel": "1 year to less than 2 years",
+    "educationRequirements": [
+      "Bachelor's degree",
+      "or equivalent experience"
+    ],
+    "salaryRange": "45.00 hourly / 37.5 hours per week",
+    "keyResponsibilities": [
+      "Liaise with staff on data requirements, collection and availability",
+      "Provide advice to other informatics professionals regarding database management tools",
+      "Design and develop database",
+      "Operate database management systems to analyze data",
+      "Develop and implement data administration policy, standards and models",
+      "Research and document data requirements, data collection and administration policy, and data access rules",
+      "Develop policies and procedures for network access and usage and for the backup and recovery of data",
+      "Write scripts related to stored procedures and triggers",
+      "Collect and document user's requirements"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "Attention to detail",
+        "Work under pressure",
+        "Fast-paced environment",
+        "Tight deadlines"
+      ]
+    }
+  }
+}

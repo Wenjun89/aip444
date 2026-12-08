@@ -1,0 +1,48 @@
+{
+  "slug": "front-end-developer-toronto-on-indeed-com",
+  "sourceFile": "Front End Developer - Toronto, ON - Indeed.com.pdf",
+  "contentHash": "427b7f6f44f34c44e992015a26e289a87d0fbf4d8f05dfcd02071f401a2702ec",
+  "extractedAt": "2026-12-02T16:08:53.437Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Front End Developer",
+    "company": "Lucova Inc.",
+    "location": "Toronto, ON",
+    "remoteStatus": null,
+    "requiredSkills": [
+      "HTML",
+      "Javascript",
+      "CSS",
+      "Javascript application framework (Angular or similar)",
+      "Chrome Dev Tools"
+    ],
+    "preferredSkills": [
+      "CSS preprocessors",
+      "JS package managers",
+      "task runners"
+    ],
+    "experienceLevel": "1-3 yrs",
+    "educationRequirements": [
+      "Bachelor degree with a technical major in engineering or computer science or equivalent in experience and expertise"
+    ],
+    "salaryRange": null,
+    "keyResponsibilities": [
+      "Be part of the design and development of the Lucova platform",
+      "Prepare any documentation and specifications as needed to communicate solutions to senior team members",
+      "Learn and implement quality standards and processes, as well as become proficient in the Payment Card Industry (PCI) standards",
+      "Tests, tests, tests! We love test scripts, and anything that can help us troubleshoot and debug",
+      "Join other team members on client engagements and presentations"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "Strong attention to details",
+        "Security and delivery on specifications",
+        "Demonstrate initiative",
+        "Ability to multitask",
+        "Time management skills"
+      ]
+    }
+  }
+}

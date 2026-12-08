@@ -1,0 +1,57 @@
+{
+  "targetSlug": "front-end-developer-toronto-on-indeed-com",
+  "companyName": "Lucova Inc.",
+  "status": "complete",
+  "statusReason": null,
+  "searchCallsUsed": 5,
+  "searchCallsBudget": 6,
+  "modelTurnsUsed": 2,
+  "modelTurnsBudget": 10,
+  "queriesExecuted": [
+    "Lucova Inc. business overview",
+    "Lucova Inc. recent developments news",
+    "Lucova Inc. company culture",
+    "Lucova Inc. interview process",
+    "Lucova Inc. Front End Developer role responsibilities"
+  ],
+  "businessOverview": {
+    "summary": "Lucova combines technology, data, and human interaction to enhance in-store commerce experiences. Their solutions include Bluetooth technology that allows smartphones to interact with point-of-sale systems, enabling features like hands-free payments and real-time customer insights.",
+    "sourceType": "third_party",
+    "uncertaintyNote": null
+  },
+  "recentDevelopments": [
+    {
+      "item": "Lucova has launched a mobile application, Lucova Campus, aimed at improving dining experiences on college campuses across North America. This app facilitates mobile ordering and payments, enhancing convenience for students.",
+      "sourceType": "third_party",
+      "uncertaintyNote": null
+    }
+  ],
+  "cultureSignals": [
+    {
+      "signal": "Lucova promotes a startup culture characterized by innovation and collaboration. Employees are encouraged to take initiative and contribute to shaping the company's future. The environment is fast-paced, requiring strong time management and multitasking skills.",
+      "sourceType": "third_party",
+      "uncertaintyNote": null
+    }
+  ],
+  "reportedInterviewProcess": {
+    "summary": "Specific details on the interview process were not found, but the company emphasizes the importance of attention to detail, security, and delivering on specifications. Candidates are expected to demonstrate initiative and effective time management skills.",
+    "sourceType": "unknown",
+    "uncertaintyNote": "Details on the interview process are sparse."
+  },
+  "sourceUrls": [
+    "https://tavily.com/knowledge/company/R87BfnGGWv1y",
+    "https://www.linkedin.com/company/lucova-inc-",
+    "https://ca.indeed.com/q-css-jobs-l-toronto,-on-jobs.html",
+    "https://laopinion.com/latinowire/lucova-brings-mobile-order-pay-to-campuses-across-north-america",
+    "https://www.lucova.com",
+    "https://apps.apple.com/us/developer/lucova-inc/id584318983",
+    "https://contactout.com/Andre-Cordoba-4102694",
+    "https://www.freshideasfood.com/graphic-design-usa-award-winner",
+    "https://news.ycombinator.com/item?id=12405698",
+    "https://www.linkedin.com/in/shivanu-thiyagarajah-84560917",
+    "https://ca.indeed.com/q-junior-front-end-developer-l-ontario-jobs.html",
+    "https://emplois.ca.indeed.com/q-front-end-developer-react-l-toronto,-on-jobs.html",
+    "https://www.indeed.com/hire/job-description/front-end-developer"
+  ],
+  "researchedAt": "2026-12-02T16:09:37.770Z"
+}

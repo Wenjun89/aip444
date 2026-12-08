@@ -1,0 +1,27 @@
+{
+  "name": "aip444-assignment-02-interview-coach",
+  "version": "1.0.0",
+  "description": "End-to-end Interview Coach with Phase 1 Market Analysis workflow, Phase 2 Profile & Probe Map workflow, and Phase 3 Research, Mock Interview, Grader, and HTML Report agents.",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "analyze-market": "node dist/cli.js analyze-market",
+    "build-profile": "node dist/cli.js build-profile",
+    "target": "node dist/cli.js target",
+    "interview": "node dist/cli.js interview",
+    "dev": "tsc -p tsconfig.json && node dist/cli.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.3",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3.24.1",
+    "zod-to-json-schema": "^3.23.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/pdf-parse": "^1.1.5",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "frontend-engineer-toronto-jobleads-com",
+  "sourceFile": "Frontend Engineer _ Toronto _ JobLeads.com.pdf",
+  "contentHash": "097555e08f4a20a5c13696a46b974e661c567ac48fd1b6d1ecd54d376682d350",
+  "extractedAt": "2026-12-02T16:03:35.782Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Frontend Engineer",
+    "company": "US Mobile",
+    "location": "Toronto",
+    "remoteStatus": "onsite",
+    "requiredSkills": [
+      "front-end engineering",
+      "TypeScript",
+      "React",
+      "CSS-in-JS",
+      "UX accessibility"
+    ],
+    "preferredSkills": [
+      "TanStack Query",
+      "Redux",
+      "Zustand"
+    ],
+    "experienceLevel": "3+ years",
+    "educationRequirements": [],
+    "salaryRange": "CAD 90,000 - 135,000",
+    "keyResponsibilities": [
+      "Build state-driven UI adapting to network-specific quirks.",
+      "Support legacy and new plans simultaneously.",
+      "Create accessible interfaces across platforms.",
+      "Contribute to AI chatbot, user control dashboard, e-commerce.",
+      "Build front-end features with React, TypeScript, CSS.",
+      "Create UI components for web and React Native.",
+      "Apply accessibility and performance best practices.",
+      "Collaborate with backend, product, design teams.",
+      "Write tests and participate in code reviews."
+    ],
+    "interviewSignals": {
+      "interviewProcess": [],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "collaborative",
+        "self-starter",
+        "accepts feedback",
+        "thrives in fast-paced environments"
+      ]
+    }
+  }
+}

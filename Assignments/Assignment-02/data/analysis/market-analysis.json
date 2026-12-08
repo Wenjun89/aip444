@@ -1,0 +1,157 @@
+{
+  "totalPostingsAnalyzed": 8,
+  "domainSummary": "The job postings analyzed primarily focus on data-related roles, including Data Administrators, Data Analysts, and Database Analysts, with a mix of software engineering positions. Most positions are located in Ontario, Canada, with varying remote work options. The roles require a combination of technical skills in data management, database design, and programming, alongside soft skills such as communication and problem-solving.",
+  "commonSkills": [
+    {
+      "skill": "Data management",
+      "category": "required",
+      "count": 5,
+      "totalPostings": 8,
+      "summary": "A critical skill across multiple roles, indicating the importance of managing and organizing data effectively."
+    },
+    {
+      "skill": "Database design and development",
+      "category": "required",
+      "count": 4,
+      "totalPostings": 8,
+      "summary": "Essential for roles focused on creating and maintaining databases."
+    },
+    {
+      "skill": "Attention to detail",
+      "category": "both",
+      "count": 4,
+      "totalPostings": 8,
+      "summary": "Valued in both technical and analytical roles, highlighting the need for precision in data handling."
+    },
+    {
+      "skill": "SQL",
+      "category": "preferred",
+      "count": 3,
+      "totalPostings": 8,
+      "summary": "A common programming language for managing and querying databases, preferred in several postings."
+    },
+    {
+      "skill": "Communication skills",
+      "category": "required",
+      "count": 3,
+      "totalPostings": 8,
+      "summary": "Important for liaising with teams and stakeholders regarding data requirements."
+    }
+  ],
+  "experienceRequirements": {
+    "summary": "Experience levels vary across postings, with most requiring 1 to 3 years of experience, while some positions are entry-level or require more than 3 years.",
+    "commonLevels": [
+      {
+        "level": "Entry level",
+        "count": 1
+      },
+      {
+        "level": "1 year to less than 2 years",
+        "count": 2
+      },
+      {
+        "level": "2 years to less than 3 years",
+        "count": 2
+      },
+      {
+        "level": "3 years",
+        "count": 1
+      },
+      {
+        "level": "3+ years",
+        "count": 1
+      }
+    ]
+  },
+  "educationRequirements": {
+    "summary": "Most positions require at least a Bachelor's degree or equivalent experience, with some roles accepting post-secondary education or specific certifications.",
+    "commonCredentials": [
+      {
+        "credential": "Bachelor's degree",
+        "count": 4
+      },
+      {
+        "credential": "Post-secondary education or equivalent",
+        "count": 1
+      },
+      {
+        "credential": "University Degree in related field",
+        "count": 1
+      },
+      {
+        "credential": "College, CEGEP or other non-university certificate",
+        "count": 1
+      },
+      {
+        "credential": "PPAC/CEBS certification",
+        "count": 1
+      }
+    ]
+  },
+  "commonResponsibilities": [
+    {
+      "responsibility": "Liaise with staff on data requirements, collection and availability",
+      "count": 5,
+      "notes": "A recurring responsibility across multiple roles, emphasizing collaboration."
+    },
+    {
+      "responsibility": "Develop and implement data administration policy",
+      "count": 4,
+      "notes": "Critical for ensuring data governance and compliance."
+    },
+    {
+      "responsibility": "Design and develop database",
+      "count": 4,
+      "notes": "A key task for roles focused on database management."
+    },
+    {
+      "responsibility": "Write scripts related to stored procedures and triggers",
+      "count": 4,
+      "notes": "Important for automating database tasks."
+    },
+    {
+      "responsibility": "Provide technical and professional advice",
+      "count": 3,
+      "notes": "Highlights the advisory role of data professionals."
+    }
+  ],
+  "compensationInsights": {
+    "postingsWithSalaryCount": 5,
+    "observedRanges": [
+      "$45.00 hourly / 37.5 hours per week",
+      "$73,792.00 to $85,720.00 per year",
+      "$84,234 annually",
+      "$95,000 annually",
+      "CA$40.00–CA$50.00 hourly",
+      "CAD 90,000 - 135,000"
+    ],
+    "notes": "Salary ranges vary significantly based on role, experience, and location, with some positions offering hourly rates while others provide annual salaries."
+  },
+  "emphasizedCompetencies": [
+    {
+      "competency": "Attention to detail",
+      "count": 4,
+      "signals": [
+        "Fast-paced environment",
+        "Work under pressure",
+        "Tight deadlines"
+      ]
+    },
+    {
+      "competency": "Problem-solving",
+      "count": 3,
+      "signals": [
+        "Analytical skills",
+        "Organizational skills"
+      ]
+    },
+    {
+      "competency": "Collaboration",
+      "count": 3,
+      "signals": [
+        "Team player",
+        "Communication skills"
+      ]
+    }
+  ]
+}

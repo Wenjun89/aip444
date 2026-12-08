@@ -1,0 +1,49 @@
+{
+  "slug": "data-administrator-mississauga-on-job-posting-job-bank",
+  "sourceFile": "data administrator - Mississauga, ON - Job posting - Job Bank.pdf",
+  "contentHash": "89d92b2dde2bc6dc5759a99509d87c820713d9cf0634bd959ae2891bd8222aa6",
+  "extractedAt": "2026-12-02T16:03:03.523Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Data Administrator",
+    "company": "Futures Canadian College of Business Health & Technology",
+    "location": "Mississauga, ON",
+    "remoteStatus": "onsite",
+    "requiredSkills": [
+      "Develop and implement a strategic blueprint for databases",
+      "Liaise with staff on data requirements",
+      "Develop and implement data administration policy",
+      "Research and document data requirements",
+      "Develop policies for network access and data backup",
+      "Lead teams of data administrators",
+      "Write scripts for stored procedures and triggers",
+      "Provide technical and professional advice"
+    ],
+    "preferredSkills": [],
+    "experienceLevel": "2 years to less than 3 years",
+    "educationRequirements": [
+      "Bachelor's degree"
+    ],
+    "salaryRange": "45.00 hourly / 37.5 hours per week",
+    "keyResponsibilities": [
+      "Develop and implement a strategic blueprint to follow when deploying databases within their organization",
+      "Liaise with staff on data requirements, collection and availability",
+      "Develop and implement data administration policy, standards and models",
+      "Research and document data requirements, data collection and administration policy, and data access rules",
+      "Develop policies and procedures for network access and usage and for the backup and recovery of data",
+      "Lead and co-ordinate teams of data administrators in the development and implementation of data policies, standards and models",
+      "Write scripts related to stored procedures and triggers",
+      "Provide technical and professional advice"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "Fast-paced environment",
+        "Work under pressure",
+        "Tight deadlines",
+        "Attention to detail"
+      ]
+    }
+  }
+}

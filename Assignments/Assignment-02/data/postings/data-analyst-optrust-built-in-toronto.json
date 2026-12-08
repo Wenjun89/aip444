@@ -1,0 +1,55 @@
+{
+  "slug": "data-analyst-optrust-built-in-toronto",
+  "sourceFile": "Data Analyst - OPTrust _ Built In Toronto.pdf",
+  "contentHash": "99758b0b03a732bb72ab91fb4fc200c9077528be520e55dfc6d494467ebf5797",
+  "extractedAt": "2026-12-02T16:03:12.798Z",
+  "modelUsed": "openai/gpt-4o-mini",
+  "data": {
+    "jobTitle": "Data Analyst",
+    "company": "OPTrust",
+    "location": "Toronto, ON, CAN",
+    "remoteStatus": "hybrid",
+    "requiredSkills": [
+      "Data management",
+      "Data validation",
+      "User acceptance testing",
+      "Communication skills",
+      "Problem-solving",
+      "Analytical skills",
+      "Organizational skills",
+      "Attention to detail"
+    ],
+    "preferredSkills": [
+      "PPAC/CEBS certification",
+      "Knowledge of OPSEU Pension Plan text provisions",
+      "Proficient in MS Office",
+      "SQL",
+      "MS Power BI"
+    ],
+    "experienceLevel": "Entry level",
+    "educationRequirements": [
+      "Post-secondary education or equivalent"
+    ],
+    "salaryRange": "$73,792.00 to $85,720.00 per year",
+    "keyResponsibilities": [
+      "Manages and validates pension member data",
+      "Performs user acceptance testing",
+      "Supports pension-related special projects",
+      "Improves data control procedures",
+      "Communicates with employers and internal teams about data requirements",
+      "Identifies trends and recommends process improvements"
+    ],
+    "interviewSignals": {
+      "interviewProcess": [],
+      "technicalAssessments": [],
+      "competenciesAndValues": [
+        "collaboration and teamwork",
+        "integrity",
+        "respect",
+        "flexibility",
+        "excellence",
+        "continuous improvement"
+      ]
+    }
+  }
+}

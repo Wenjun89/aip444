@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-02T16:03:40.138Z",
+  "postings": {
+    "data-administrator-mississauga-on-job-posting-job-bank": {
+      "slug": "data-administrator-mississauga-on-job-posting-job-bank",
+      "sourceFile": "data administrator - Mississauga, ON - Job posting - Job Bank.pdf",
+      "contentHash": "89d92b2dde2bc6dc5759a99509d87c820713d9cf0634bd959ae2891bd8222aa6",
+      "extractedAt": "2026-12-02T16:03:03.523Z"
+    },
+    "data-analyst-informatics-and-systems-mississauga-on-job-post": {
+      "slug": "data-analyst-informatics-and-systems-mississauga-on-job-post",
+      "sourceFile": "data analyst - informatics and systems - Mississauga, ON - Job posting - Job Bank.pdf",
+      "contentHash": "b7b031dc0a1b1938eed217eb5aa4c2d41b1a3f4ad557442beac8fea5e0cc7977",
+      "extractedAt": "2026-12-02T16:03:08.620Z"
+    },
+    "data-analyst-optrust-built-in-toronto": {
+      "slug": "data-analyst-optrust-built-in-toronto",
+      "sourceFile": "Data Analyst - OPTrust _ Built In Toronto.pdf",
+      "contentHash": "99758b0b03a732bb72ab91fb4fc200c9077528be520e55dfc6d494467ebf5797",
+      "extractedAt": "2026-12-02T16:03:12.798Z"
+    },
+    "database-analyst-toronto-on-indeed-com": {
+      "slug": "database-analyst-toronto-on-indeed-com",
+      "sourceFile": "Database Analyst - Toronto, ON - Indeed.com.pdf",
+      "contentHash": "decb0a0eff6c2bb5a3cbcadae51062493a9745717b57f14e11aa36b28e35d7c2",
+      "extractedAt": "2026-12-02T16:03:19.363Z"
+    },
+    "database-analyst-dba-north-york-on-job-posting-job-bank": {
+      "slug": "database-analyst-dba-north-york-on-job-posting-job-bank",
+      "sourceFile": "database analyst (DBA) - North York, ON - Job posting - Job Bank.pdf",
+      "contentHash": "82beb8031809a5a36ec6dbd8fa745a2bb5d7fe2cfb6ec75a9455417b18249413",
+      "extractedAt": "2026-12-02T16:03:27.958Z"
+    },
+    "front-end-developer-toronto-on-indeed-com": {
+      "slug": "front-end-developer-toronto-on-indeed-com",
+      "sourceFile": "Front End Developer - Toronto, ON - Indeed.com.pdf",
+      "contentHash": "427b7f6f44f34c44e992015a26e289a87d0fbf4d8f05dfcd02071f401a2702ec",
+      "extractedAt": "2026-12-02T16:03:31.803Z"
+    },
+    "frontend-engineer-toronto-jobleads-com": {
+      "slug": "frontend-engineer-toronto-jobleads-com",
+      "sourceFile": "Frontend Engineer _ Toronto _ JobLeads.com.pdf",
+      "contentHash": "097555e08f4a20a5c13696a46b974e661c567ac48fd1b6d1ecd54d376682d350",
+      "extractedAt": "2026-12-02T16:03:35.782Z"
+    },
+    "talent-com-job-search-find-jobs-hiring-near-you": {
+      "slug": "talent-com-job-search-find-jobs-hiring-near-you",
+      "sourceFile": "Talent.com_ Job Search _ Find Jobs Hiring Near You.pdf",
+      "contentHash": "c6673f56a9670e64fb9afdb2c826d19e42406a246dfe320532eac3da486e47ee",
+      "extractedAt": "2026-12-02T16:03:40.137Z"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "candidateSummary": null,
+  "skillsAndTechnologies": [
+    "MySQL",
+    "C++",
+    "Python",
+    "SQL",
+    "MS Excel",
+    "PowerPoint",
+    "C",
+    "Java",
+    "JavaScript",
+    "Oracle",
+    "HTML",
+    "CSS",
+    "MS Visual Studio",
+    "Photoshop",
+    "MS Office"
+  ],
+  "workExperience": [
+    {
+      "role": "Administrative Officer",
+      "organization": "Canada Pacific Rim Education Group",
+      "period": "October, 2013 – March, 2018",
+      "responsibilities": [
+        "Managed client profiles and records within the company database to ensure data integrity and easy access for the management team.",
+        "Maintained accurate management information systems to support data-driven decision-making and operational consistency.",
+        "Reviewed operational reports and schedules frequently to maximize efficiency and eliminate errors in business processes."
+      ],
+      "achievements": []
+    },
+    {
+      "role": "",
+      "organization": null,
+      "period": null,
+      "responsibilities": [],
+      "achievements": []
+    }
+  ],
+  "education": [
+    {
+      "degreeOrProgram": "Computer Programmer and Analysis",
+      "institution": "Seneca Polytechnic",
+      "periodOrStatus": "May 2023 – Present",
+      "details": []
+    },
+    {
+      "degreeOrProgram": "Diploma of General Business",
+      "institution": "Centennial College",
+      "periodOrStatus": "September 2010 – July 2012",
+      "details": []
+    }
+  ],
+  "certificationsAndTraining": [],
+  "projects": [
+    {
+      "name": "Personal project",
+      "description": "",
+      "technologies": [],
+      "outcomes": []
+    }
+  ],
+  "accomplishments": []
+}
